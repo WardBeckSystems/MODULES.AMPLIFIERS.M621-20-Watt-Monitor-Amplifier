@@ -16,6 +16,8 @@ Ward-Beck Systems M621, 1970|3. Wiki page: [M621 on WBSps.ca](https://wardbecksy
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1970 - M621 - M621T vint p5.jpg](MANUALS/1970%20-%20M621%20-%20M621T%20vint%20p5.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
